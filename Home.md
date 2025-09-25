@@ -1,5 +1,7 @@
 # silverSword Wiki
 
+
+
 Welcome to the official documentation of **silverSword**, a game engine/editor written in **C++** from scratch without relying on external graphics APIs.
 
 ---
